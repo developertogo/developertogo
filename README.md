@@ -21,7 +21,8 @@ Welcome to my GitHub profile! I focus on creating clean, efficient, and user-cen
       <div style="padding: 16px; border: 1px solid #d0d7de; border-radius: 6px;">
         <div>
           <a href="https://github.com/developertogo/livekit-agents/tree/feat/plugin-posthog" style="font-weight: bold; color: #0969da; text-decoration: none; font-size: 14px;">
-            📦 livekit.plugins.posthog
+          <a href="https://github.com/developertogo/livekit-agents/commit/92d1ca1537706ecd0080117ea12d2fed14da24d1" style="font-weight: bold; color: #0969da; text-decoration: none; font-size: 14px;">
+            📦 livekit.plugins.posthog - commit 92d1ca1
           </a>
         </div>
         <p style="margin: 8px 0 8px 0; color: #57606a; font-size: 13px; line-height: 1.5;">
